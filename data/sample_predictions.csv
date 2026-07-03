@@ -1,0 +1,51 @@
+Ticket_ID,Priority_Level,inferred_severity_label,mismatch_type,model_mismatch_probability,model_predicted_mismatch
+TKT-103223,Medium,Medium,Consistent,0.0002732268,0
+TKT-106778,Low,Medium,Consistent,4.2672374e-07,0
+TKT-102088,Medium,Medium,Consistent,0.0019481231,0
+TKT-108681,High,High,Consistent,0.13265714,0
+TKT-118588,Medium,Medium,Consistent,0.00041435167,0
+TKT-107772,Medium,Medium,Consistent,0.0015113897,0
+TKT-105471,Medium,High,Consistent,0.72500163,1
+TKT-113969,Medium,High,Consistent,2.0149178e-06,0
+TKT-114334,Medium,High,Consistent,0.0059082704,0
+TKT-117540,Medium,Medium,Consistent,0.0002860179,0
+TKT-112293,Medium,Medium,Consistent,0.040278777,0
+TKT-104444,Medium,Medium,Consistent,0.017806098,0
+TKT-103865,High,Low,False Alarm,1.5639385e-05,0
+TKT-103975,Low,Medium,Consistent,0.00019978608,0
+TKT-106852,Low,Low,Consistent,0.016103283,0
+TKT-108526,Low,Low,Consistent,0.00043991502,0
+TKT-118976,High,Low,False Alarm,0.9836322,1
+TKT-113447,Medium,Medium,Consistent,1.992661e-10,0
+TKT-100316,Low,High,Hidden Crisis,0.9465459,1
+TKT-106917,High,Medium,Consistent,0.007341721,0
+TKT-110388,Low,Medium,Consistent,0.00629671,0
+TKT-115835,Low,Medium,Consistent,9.860835e-06,0
+TKT-107294,Medium,Low,Consistent,0.0032713823,0
+TKT-107811,High,High,Consistent,0.22639208,0
+TKT-102973,Medium,Low,Consistent,0.003223912,0
+TKT-112435,Critical,Medium,False Alarm,0.97191375,1
+TKT-110317,Low,Medium,Consistent,0.0063270573,0
+TKT-107678,High,Critical,Consistent,0.22820054,0
+TKT-113213,Medium,High,Consistent,0.033062175,0
+TKT-108822,Medium,Medium,Consistent,0.02587781,0
+TKT-109835,Low,Medium,Consistent,0.9704422,1
+TKT-100247,Critical,Medium,False Alarm,0.9713544,1
+TKT-118313,Low,Medium,Consistent,1.1315907e-05,0
+TKT-115944,Medium,High,Consistent,4.435528e-07,0
+TKT-106331,Low,Medium,Consistent,0.00083018106,0
+TKT-100635,Critical,Medium,False Alarm,0.9730523,1
+TKT-103004,Medium,High,Consistent,2.3319922e-06,0
+TKT-111489,Low,High,Hidden Crisis,0.3226189,0
+TKT-101490,Low,High,Hidden Crisis,0.80375934,1
+TKT-114839,Low,High,Hidden Crisis,0.73719364,1
+TKT-110070,Medium,Medium,Consistent,2.0738918e-05,0
+TKT-108249,Low,Low,Consistent,3.1084562e-06,0
+TKT-109387,Medium,High,Consistent,0.8365519,1
+TKT-104986,Low,Medium,Consistent,8.32965e-05,0
+TKT-106185,Medium,Medium,Consistent,5.8671772e-05,0
+TKT-114665,Medium,High,Consistent,0.079942115,0
+TKT-110162,Medium,Critical,Hidden Crisis,0.00834247,0
+TKT-105074,Critical,Medium,False Alarm,0.9822077,1
+TKT-119069,Low,Medium,Consistent,1.8003648e-05,0
+TKT-115764,Medium,Low,Consistent,3.741852e-10,0

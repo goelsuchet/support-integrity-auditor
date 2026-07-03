@@ -1,0 +1,8 @@
+signal_pair,pct_exact_agreement,cohen_kappa
+rule vs res_time,25.1,0.002
+rule vs embed,33.2,0.163
+res_time vs embed,25.1,-0.001
+mismatch_rate WITHOUT rule,24.59,
+mismatch_rate WITHOUT res_time,21.03,
+mismatch_rate WITHOUT embed,19.64,
+mismatch_rate WITH all 3 signals,14.1,

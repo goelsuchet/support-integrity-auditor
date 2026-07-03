@@ -1,0 +1,453 @@
+{
+  "TKT-105471": {
+    "ticket_id": "TKT-105471",
+    "assigned_priority": "Medium",
+    "inferred_severity": "High",
+    "mismatch_type": "Consistent",
+    "severity_delta": 1,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 2,
+        "weight": "medium",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "18h",
+        "interpretation": "percentile 0.36 within 'Billing' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 1,
+        "interpretation": "cluster-level inferred severity High",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "Assigned priority 'Medium' is consistent with inferred severity 'High'.",
+    "confidence": 0.65
+  },
+  "TKT-118976": {
+    "ticket_id": "TKT-118976",
+    "assigned_priority": "High",
+    "inferred_severity": "Low",
+    "mismatch_type": "False Alarm",
+    "severity_delta": -2,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "8h",
+        "interpretation": "percentile 0.80 within 'Fraud' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 7,
+        "interpretation": "cluster-level inferred severity Low",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "This ticket was assigned 'High' priority, but the fused signal score infers only 'Low' severity. The description contains 0 informational-style phrase(s) and 0 escalation phrase(s), suggesting the content may not warrant the assigned urgency. It took 8h to resolve, which is slower than typical for a ticket genuinely at 'High' priority.",
+    "confidence": 0.8
+  },
+  "TKT-100316": {
+    "ticket_id": "TKT-100316",
+    "assigned_priority": "Low",
+    "inferred_severity": "High",
+    "mismatch_type": "Hidden Crisis",
+    "severity_delta": 2,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "10h",
+        "interpretation": "percentile 0.33 within 'Account' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 1,
+        "interpretation": "cluster-level inferred severity High",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "This ticket was assigned 'Low' priority, but the fused signal score infers 'High' severity based on its language and resolution pattern. It was resolved in 10h, placing it in the fastest tier for its category, which does not match a low assigned priority.",
+    "confidence": 0.8
+  },
+  "TKT-112435": {
+    "ticket_id": "TKT-112435",
+    "assigned_priority": "Critical",
+    "inferred_severity": "Medium",
+    "mismatch_type": "False Alarm",
+    "severity_delta": -2,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "5h",
+        "interpretation": "percentile 0.30 within 'Fraud' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 1,
+        "interpretation": "cluster-level inferred severity High",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "This ticket was assigned 'Critical' priority, but the fused signal score infers only 'Medium' severity. The description contains 0 informational-style phrase(s) and 0 escalation phrase(s), suggesting the content may not warrant the assigned urgency. It took 5h to resolve, which is slower than typical for a ticket genuinely at 'Critical' priority.",
+    "confidence": 0.8
+  },
+  "TKT-109835": {
+    "ticket_id": "TKT-109835",
+    "assigned_priority": "Low",
+    "inferred_severity": "Medium",
+    "mismatch_type": "Consistent",
+    "severity_delta": 1,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 2,
+        "weight": "medium",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "120h",
+        "interpretation": "percentile 1.00 within 'Billing' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 1,
+        "interpretation": "cluster-level inferred severity High",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "Assigned priority 'Low' is consistent with inferred severity 'Medium'.",
+    "confidence": 0.65
+  },
+  "TKT-100247": {
+    "ticket_id": "TKT-100247",
+    "assigned_priority": "Critical",
+    "inferred_severity": "Medium",
+    "mismatch_type": "False Alarm",
+    "severity_delta": -2,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "5h",
+        "interpretation": "percentile 0.30 within 'Fraud' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 6,
+        "interpretation": "cluster-level inferred severity High",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "This ticket was assigned 'Critical' priority, but the fused signal score infers only 'Medium' severity. The description contains 0 informational-style phrase(s) and 0 escalation phrase(s), suggesting the content may not warrant the assigned urgency. It took 5h to resolve, which is slower than typical for a ticket genuinely at 'Critical' priority.",
+    "confidence": 0.8
+  },
+  "TKT-100635": {
+    "ticket_id": "TKT-100635",
+    "assigned_priority": "Critical",
+    "inferred_severity": "Medium",
+    "mismatch_type": "False Alarm",
+    "severity_delta": -2,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "18h",
+        "interpretation": "percentile 1.00 within 'Fraud' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 6,
+        "interpretation": "cluster-level inferred severity High",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "This ticket was assigned 'Critical' priority, but the fused signal score infers only 'Medium' severity. The description contains 0 informational-style phrase(s) and 0 escalation phrase(s), suggesting the content may not warrant the assigned urgency. It took 18h to resolve, which is slower than typical for a ticket genuinely at 'Critical' priority.",
+    "confidence": 0.8
+  },
+  "TKT-101490": {
+    "ticket_id": "TKT-101490",
+    "assigned_priority": "Low",
+    "inferred_severity": "High",
+    "mismatch_type": "Hidden Crisis",
+    "severity_delta": 2,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 1,
+        "weight": "medium",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "23h",
+        "interpretation": "percentile 0.47 within 'Technical' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 3,
+        "interpretation": "cluster-level inferred severity Critical",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "This ticket was assigned 'Low' priority, but the fused signal score infers 'High' severity based on its language and resolution pattern. The description contains 0 escalation phrase(s) and 1 failure-language phrase(s), which is inconsistent with a low-urgency label. It was resolved in 23h, placing it in the fastest tier for its category, which does not match a low assigned priority.",
+    "confidence": 0.8
+  },
+  "TKT-114839": {
+    "ticket_id": "TKT-114839",
+    "assigned_priority": "Low",
+    "inferred_severity": "High",
+    "mismatch_type": "Hidden Crisis",
+    "severity_delta": 2,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 1,
+        "weight": "medium",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "13h",
+        "interpretation": "percentile 0.27 within 'Technical' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 3,
+        "interpretation": "cluster-level inferred severity Critical",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "This ticket was assigned 'Low' priority, but the fused signal score infers 'High' severity based on its language and resolution pattern. The description contains 0 escalation phrase(s) and 1 failure-language phrase(s), which is inconsistent with a low-urgency label. It was resolved in 13h, placing it in the fastest tier for its category, which does not match a low assigned priority.",
+    "confidence": 0.8
+  },
+  "TKT-109387": {
+    "ticket_id": "TKT-109387",
+    "assigned_priority": "Medium",
+    "inferred_severity": "High",
+    "mismatch_type": "Consistent",
+    "severity_delta": 1,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 2,
+        "weight": "medium",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "50h",
+        "interpretation": "percentile 0.80 within 'Technical' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 5,
+        "interpretation": "cluster-level inferred severity Critical",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "Assigned priority 'Medium' is consistent with inferred severity 'High'.",
+    "confidence": 0.65
+  },
+  "TKT-105074": {
+    "ticket_id": "TKT-105074",
+    "assigned_priority": "Critical",
+    "inferred_severity": "Medium",
+    "mismatch_type": "False Alarm",
+    "severity_delta": -2,
+    "feature_evidence": [
+      {
+        "signal": "rule_escalation_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_failure_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "rule_informational_count",
+        "value": 0,
+        "weight": "none",
+        "source_field": "Ticket_Description"
+      },
+      {
+        "signal": "resolution_time",
+        "value": "7h",
+        "interpretation": "percentile 0.60 within 'Fraud' category",
+        "source_field": "Resolution_Time_Hours"
+      },
+      {
+        "signal": "embedding_cluster",
+        "value": 6,
+        "interpretation": "cluster-level inferred severity High",
+        "source_field": "Ticket_Description (TF-IDF/SVD cluster)"
+      }
+    ],
+    "constraint_analysis": "This ticket was assigned 'Critical' priority, but the fused signal score infers only 'Medium' severity. The description contains 0 informational-style phrase(s) and 0 escalation phrase(s), suggesting the content may not warrant the assigned urgency. It took 7h to resolve, which is slower than typical for a ticket genuinely at 'Critical' priority.",
+    "confidence": 0.8
+  }
+}
